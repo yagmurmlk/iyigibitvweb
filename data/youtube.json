@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-31",
+ "fetchedAt": "2027-01-01",
  "channel": {
   "id": "UCtGZKxtzMXxCq6mL9I-Qocg",
   "title": "İyi Gibi TV",
@@ -7,7 +7,7 @@
   "description": "Güzel değil belki ama iyi gibi.\nBize instagram hesabımızdan ulaşabilirsiniz! @iyigibitv",
   "publishedAt": "2013-02-10T14:58:52Z",
   "stats": {
-   "viewCount": "1270011",
+   "viewCount": "1270131",
    "subscriberCount": "6590",
    "hiddenSubscriberCount": false,
    "videoCount": "155"
@@ -171,7 +171,7 @@
    "publishedAt": "2026-11-19T14:34:00Z",
    "durationSec": 160,
    "isShort": true,
-   "views": 3676,
+   "views": 3677,
    "likes": 12,
    "comments": 4,
    "tags": [],
@@ -185,7 +185,7 @@
    "publishedAt": "2026-11-18T20:59:35Z",
    "durationSec": 128,
    "isShort": true,
-   "views": 3017,
+   "views": 3020,
    "likes": 91,
    "comments": 9,
    "tags": [
@@ -220,7 +220,7 @@
    "publishedAt": "2026-11-15T04:25:37Z",
    "durationSec": 93,
    "isShort": true,
-   "views": 3594,
+   "views": 3598,
    "likes": 49,
    "comments": 6,
    "tags": [
@@ -264,7 +264,7 @@
    "publishedAt": "2026-11-09T13:11:19Z",
    "durationSec": 891,
    "isShort": false,
-   "views": 438,
+   "views": 442,
    "likes": 21,
    "comments": 7,
    "tags": [
@@ -341,7 +341,7 @@
    "publishedAt": "2026-11-05T16:03:56Z",
    "durationSec": 88,
    "isShort": true,
-   "views": 6560,
+   "views": 6573,
    "likes": 169,
    "comments": 5,
    "tags": [],
@@ -355,7 +355,7 @@
    "publishedAt": "2026-11-03T14:34:18Z",
    "durationSec": 97,
    "isShort": true,
-   "views": 3947,
+   "views": 3950,
    "likes": 37,
    "comments": 5,
    "tags": [],
@@ -416,7 +416,7 @@
    "publishedAt": "2026-10-28T13:01:58Z",
    "durationSec": 84,
    "isShort": true,
-   "views": 1424,
+   "views": 1427,
    "likes": 20,
    "comments": 1,
    "tags": [],
@@ -484,7 +484,7 @@
    "publishedAt": "2026-08-15T17:41:12Z",
    "durationSec": 1803,
    "isShort": false,
-   "views": 828,
+   "views": 832,
    "likes": 43,
    "comments": 7,
    "tags": [
@@ -528,7 +528,7 @@
    "publishedAt": "2026-07-23T11:41:41Z",
    "durationSec": 1834,
    "isShort": false,
-   "views": 1769,
+   "views": 1771,
    "likes": 41,
    "comments": 9,
    "tags": [
@@ -629,7 +629,7 @@
    "publishedAt": "2026-03-08T03:58:22Z",
    "durationSec": 74,
    "isShort": true,
-   "views": 3015,
+   "views": 3016,
    "likes": 101,
    "comments": 5,
    "tags": [
@@ -701,7 +701,7 @@
    "publishedAt": "2026-01-25T12:00:49Z",
    "durationSec": 1191,
    "isShort": false,
-   "views": 1367,
+   "views": 1369,
    "likes": 38,
    "comments": 15,
    "tags": [
@@ -765,7 +765,7 @@
    "publishedAt": "2025-06-12T13:09:51Z",
    "durationSec": 2626,
    "isShort": false,
-   "views": 16185,
+   "views": 16193,
    "likes": 499,
    "comments": 70,
    "tags": [
@@ -815,7 +815,7 @@
    "publishedAt": "2025-03-19T05:00:24Z",
    "durationSec": 2243,
    "isShort": false,
-   "views": 35599,
+   "views": 35607,
    "likes": 728,
    "comments": 200,
    "tags": [
@@ -1013,7 +1013,7 @@
    "publishedAt": "2024-09-04T20:31:58Z",
    "durationSec": 1174,
    "isShort": false,
-   "views": 3919,
+   "views": 3920,
    "likes": 270,
    "comments": 100,
    "tags": [
@@ -1065,7 +1065,7 @@
    "publishedAt": "2024-08-27T19:47:09Z",
    "durationSec": 1203,
    "isShort": false,
-   "views": 5107,
+   "views": 5108,
    "likes": 334,
    "comments": 68,
    "tags": [
@@ -1311,7 +1311,7 @@
    "publishedAt": "2024-06-04T04:00:06Z",
    "durationSec": 1536,
    "isShort": false,
-   "views": 16229,
+   "views": 16231,
    "likes": 667,
    "comments": 127,
    "tags": [
@@ -1606,7 +1606,7 @@
    "publishedAt": "2024-03-03T19:36:58Z",
    "durationSec": 844,
    "isShort": false,
-   "views": 14479,
+   "views": 14480,
    "likes": 857,
    "comments": 173,
    "tags": [
@@ -1969,7 +1969,7 @@
    "publishedAt": "2024-02-03T11:37:00Z",
    "durationSec": 728,
    "isShort": false,
-   "views": 1737,
+   "views": 1738,
    "likes": 36,
    "comments": 16,
    "tags": [
@@ -2108,7 +2108,7 @@
    "publishedAt": "2024-01-22T21:28:13Z",
    "durationSec": 61,
    "isShort": true,
-   "views": 695,
+   "views": 696,
    "likes": 51,
    "comments": 4,
    "tags": [
@@ -2248,7 +2248,7 @@
    "publishedAt": "2024-01-06T16:42:49Z",
    "durationSec": 1277,
    "isShort": false,
-   "views": 42208,
+   "views": 42209,
    "likes": 1284,
    "comments": 284,
    "tags": [
@@ -2384,7 +2384,7 @@
    "publishedAt": "2023-12-27T20:11:17Z",
    "durationSec": 1062,
    "isShort": false,
-   "views": 47831,
+   "views": 47834,
    "likes": 1452,
    "comments": 236,
    "tags": [
@@ -2523,7 +2523,7 @@
    "publishedAt": "2023-12-15T21:37:26Z",
    "durationSec": 1151,
    "isShort": false,
-   "views": 95845,
+   "views": 95846,
    "likes": 2465,
    "comments": 384,
    "tags": [
@@ -2650,7 +2650,7 @@
    "publishedAt": "2023-12-09T20:21:32Z",
    "durationSec": 1140,
    "isShort": false,
-   "views": 234789,
+   "views": 234793,
    "likes": 4441,
    "comments": 864,
    "tags": [
@@ -2990,7 +2990,7 @@
    "publishedAt": "2023-09-29T06:44:52Z",
    "durationSec": 478,
    "isShort": false,
-   "views": 4247,
+   "views": 4249,
    "likes": 233,
    "comments": 11,
    "tags": [
@@ -3241,7 +3241,7 @@
    "publishedAt": "2023-03-07T07:46:45Z",
    "durationSec": 10,
    "isShort": true,
-   "views": 13291,
+   "views": 13297,
    "likes": 84,
    "comments": 1,
    "tags": [
@@ -3258,7 +3258,7 @@
    "publishedAt": "2023-03-03T21:50:02Z",
    "durationSec": 748,
    "isShort": false,
-   "views": 1159,
+   "views": 1162,
    "likes": 60,
    "comments": 4,
    "tags": [
@@ -3524,7 +3524,7 @@
    "publishedAt": "2023-01-09T09:24:25Z",
    "durationSec": 30,
    "isShort": true,
-   "views": 2055,
+   "views": 2056,
    "likes": 31,
    "comments": 6,
    "tags": [
@@ -3587,7 +3587,7 @@
    "publishedAt": "2023-01-08T17:09:47Z",
    "durationSec": 16,
    "isShort": true,
-   "views": 59459,
+   "views": 59476,
    "likes": 332,
    "comments": 2,
    "tags": [
@@ -3644,7 +3644,7 @@
    "publishedAt": "2023-01-03T21:56:16Z",
    "durationSec": 309,
    "isShort": false,
-   "views": 1673,
+   "views": 1675,
    "likes": 32,
    "comments": 2,
    "tags": [
@@ -4302,7 +4302,7 @@
    "publishedAt": "2022-12-02T18:56:45Z",
    "durationSec": 15,
    "isShort": true,
-   "views": 3991,
+   "views": 3993,
    "likes": 50,
    "comments": 1,
    "tags": [
@@ -4330,7 +4330,7 @@
    "publishedAt": "2022-12-01T17:52:46Z",
    "durationSec": 13,
    "isShort": true,
-   "views": 6502,
+   "views": 6513,
    "likes": 81,
    "comments": 5,
    "tags": [
@@ -4426,7 +4426,7 @@
    "publishedAt": "2022-11-24T20:17:11Z",
    "durationSec": 183,
    "isShort": false,
-   "views": 4965,
+   "views": 4968,
    "likes": 54,
    "comments": 10,
    "tags": [
@@ -4577,7 +4577,7 @@
    "publishedAt": "2022-11-16T01:31:14Z",
    "durationSec": 55,
    "isShort": true,
-   "views": 19866,
+   "views": 19892,
    "likes": 120,
    "comments": 13,
    "tags": [
@@ -4608,7 +4608,7 @@
    "publishedAt": "2022-11-16T01:26:59Z",
    "durationSec": 33,
    "isShort": true,
-   "views": 24863,
+   "views": 24877,
    "likes": 158,
    "comments": 5,
    "tags": [
@@ -4771,7 +4771,7 @@
    "publishedAt": "2022-11-12T02:56:11Z",
    "durationSec": 16,
    "isShort": true,
-   "views": 8906,
+   "views": 8921,
    "likes": 70,
    "comments": 3,
    "tags": [
@@ -4829,7 +4829,7 @@
    "publishedAt": "2022-11-12T01:56:53Z",
    "durationSec": 61,
    "isShort": true,
-   "views": 28780,
+   "views": 28795,
    "likes": 141,
    "comments": 7,
    "tags": [
@@ -4995,7 +4995,7 @@
    "publishedAt": "2022-02-05T20:58:10Z",
    "durationSec": 118,
    "isShort": true,
-   "views": 4710,
+   "views": 4713,
    "likes": 64,
    "comments": 22,
    "tags": [
@@ -5023,7 +5023,7 @@
    "publishedAt": "2018-08-12T14:21:20Z",
    "durationSec": 305,
    "isShort": false,
-   "views": 91790,
+   "views": 91789,
    "likes": 1404,
    "comments": 541,
    "tags": [],
